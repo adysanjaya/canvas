@@ -1,0 +1,21 @@
+.wrapper {
+  position: fixed;
+  left: 24px;
+  bottom: 24px;
+  z-index: 90;
+  width: 200px;
+  height: 150px;
+  background: var(--toolbar-bg);
+  border: 1px solid var(--toolbar-border);
+  border-radius: 12px;
+  box-shadow: var(--toolbar-shadow);
+  overflow: hidden;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.minimapCanvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

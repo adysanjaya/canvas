@@ -1,0 +1,11 @@
+.canvas {
+  position: fixed;
+  inset: 0;
+  touch-action: none;
+  user-select: none;
+  cursor: crosshair;
+}
+
+.canvas.eraser {
+  cursor: cell;
+}
