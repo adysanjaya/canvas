@@ -10,6 +10,10 @@ A lightweight, highly performant, vector-based drawing application built from th
 
 <br/>
 
+**✨ [Try the Live Demo](https://canvas.getpulsa.co.id/)**
+
+<br/>
+
 <a href="#features">Features</a>
 <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
 <a href="#getting-started">Getting Started</a>
